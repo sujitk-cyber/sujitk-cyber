@@ -17,7 +17,6 @@
 #### more projects
 
 <!-- PROJECTS:START -->
-- [global-rate-limiter](https://github.com/sujitk-cyber/global-rate-limiter): a rate limiter simulation across multiple data centers, inspired by a Cloudflare post (Go, in progress)
 <!-- PROJECTS:END -->
 
 <p align="center">
