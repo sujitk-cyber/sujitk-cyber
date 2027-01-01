@@ -23,7 +23,7 @@ I'm a computer science junior at Texas A&M. I like building things that deal wit
 
 **Languages**
 <br>
-<img src="https://skillicons.dev/icons?i=cpp,python,go,ts,js,java,postgres" alt="Languages">
+<img src="https://skillicons.dev/icons?i=cpp,python,go,ts,js,postgres" alt="Languages">
 
 **Frameworks and tools**
 <br>
