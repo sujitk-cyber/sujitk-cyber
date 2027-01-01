@@ -14,8 +14,6 @@
   <a href="https://github.com/sujitk-cyber/RoverRally_Martians"><img src="assets/rover-rally.svg" width="49%" alt="RoverRally_Martians: ROS 2 rover driving between waypoints and collecting samples."></a>
 </p>
 
-#### more projects
-
 <!-- PROJECTS:START -->
 <!-- PROJECTS:END -->
 
