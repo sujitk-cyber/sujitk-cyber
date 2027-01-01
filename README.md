@@ -1,5 +1,4 @@
-<h1 align="center">Sujit Kushalnagar</h1>
-<p align="center">CS @ Texas A&M &nbsp;·&nbsp; software engineering, systems, algorithms</p>
+<p align="center"><img src="assets/header.svg" alt="Sujit Kushalnagar, Computer Science at Texas A&M" width="100%"></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sujitkushalnagar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -12,7 +11,6 @@ I'm a computer science junior at Texas A&M. I like building things that deal wit
 
 - Won the **Salesforce Ignite Challenge** with my team
 - Built **WeldWarp**, which lines up pipeline inspection data from different years to estimate how fast corrosion is growing
-- Trying to ship a new project every week
 
 ### Right now
 
