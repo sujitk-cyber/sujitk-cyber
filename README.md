@@ -22,7 +22,6 @@ Computer science junior at Texas A&M. I'm mostly into software engineering, syst
 | [kalshi-event-risk-desk](https://github.com/sujitk-cyber/kalshi-event-risk-desk) | Collects Kalshi market data and alerts on price jumps and liquidity drops | C++ |
 | [Discharge-Compass](https://github.com/sujitk-cyber/Discharge-Compass) | Predicts 30-day hospital readmission risk | TypeScript, Python |
 | [RoverRally_Martians](https://github.com/sujitk-cyber/RoverRally_Martians) | ROS 2 code for a rover that drives between waypoints and collects samples | C++, Python |
-| [IAFantasyFootball3](https://github.com/sujitk-cyber/IAFantasyFootball3) | Fantasy football draft board for tracking picks | JavaScript |
 
 ### Links
 
