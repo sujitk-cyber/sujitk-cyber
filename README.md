@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Sujit Kushalnagar. CS at Texas A&amp;M. Systems that hold up under real traffic and messy data.">
+<img src="assets/banner.svg" width="100%" alt="Sujit Kushalnagar. CS at Texas A&amp;M.">
 
 <br>
 
